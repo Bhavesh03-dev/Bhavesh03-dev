@@ -22,6 +22,9 @@ I publish my writing through "A Wider Lens" on Substack.
 
 [Read A Wider Lens](https://bhaveshraman.substack.com/)
 
+Also I just started playing chess in my free time.
+
+
 ### On This GitHub
 
 This is a record of my learning and work in computer science. I use it to document experiments, develop projects, explore concepts, and gradually build towards more independent work in Artificial Intelligence and Machine Learning.
